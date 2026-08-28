@@ -1,0 +1,32 @@
+@import "tailwindcss";
+
+:root {
+  --color-bg: #f6f5ef;
+  --color-surface: #ffffff;
+  --color-surface-alt: #eef4e8;
+  --color-primary: #2f7a3d;
+  --color-primary-dark: #20592b;
+  --color-accent: #e8a33d;
+  --color-text: #20241c;
+  --color-text-muted: #63705f;
+  --color-border: #dfe3d6;
+  --color-success: #2f7a3d;
+  --color-danger: #c1462f;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+}
+
+body {
+  background: var(--color-bg);
+  color: var(--color-text);
+  font-family: "Segoe UI", ui-sans-serif, system-ui, -apple-system, sans-serif;
+}
+
+input[type="date"] {
+  color-scheme: light;
+}
+
